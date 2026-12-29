@@ -76,3 +76,7 @@ Bellinge 以合流制排水为主，研究区约 1.7 平方公里。2010—2020 
 | 28 | [S3DSS-PointNeXt](https://github.com/DLUT-lmh/S3DSS-PointNeXt) | 98 | 分别评估合成与实验室实扫点云的分割效果，现场管道另做验证。 |
 | 29 | [Sewer Defects](https://github.com/Co-UDlabs/sewer_defects) | 98 | 对管道 CCTV 画面进行标定和缺陷尺寸估计，用已知尺寸的参照物核对误差。 |
 | 30 | [Sewer Pipeline Defect Identification](https://github.com/fangxu622/Sewer-Pipeline-Defect-Identification) | 96 | 将连续视频帧的报警合并为病害事件，按管段统计误报和漏检。 |
+
+<!-- research-links -->
+
+[按研究方向找软件](RESEARCH.md)

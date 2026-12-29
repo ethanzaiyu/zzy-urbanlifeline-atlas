@@ -69,3 +69,7 @@
 | 28 | [REWET](https://github.com/snaeimi/REWET) | 98 | 模拟灾后供水恢复，比较不同修复顺序的供水恢复曲线。 |
 | 29 | [EPyT-Control](https://github.com/WaterFutures/EPyT-Control) | 97 | 在仿真环境对比调度策略，记录能耗和压力约束违反时长。 |
 | 30 | [WF4BWDF](https://github.com/WaterFutures/wf4bwdf) | 97 | 复现用水需求预测竞赛方法，比较工作日和节假日的预测残差。 |
+
+<!-- research-links -->
+
+[按研究方向找软件](RESEARCH.md)

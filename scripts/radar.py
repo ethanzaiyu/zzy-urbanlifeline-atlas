@@ -13,10 +13,10 @@ import unicodedata
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ('README.md', 'UPDATES.md', 'data/catalog.json', 'data/tools.csv',
+PUBLIC = ('RESEARCH.md','TUNNELS.md','BRIDGES.md','WATER.md','DRAINAGE.md','GAS.md','README.md', 'UPDATES.md', 'data/catalog.json', 'data/tools.csv',
           'index.html', 'scripts/layout.html')
 REQUIRED = {'group','kind','mode','use','license','terms','check'}
-EXTRA = {'guide','note','alias','special','compare'}
+EXTRA = {'sectors','directions','guide','note','alias','special','compare'}
 LINKS = {'terms','guide'}
 TYPES = {'软件与库','示例与原型','数据与算例','技能与连接器','在线资源'}
 
@@ -132,6 +132,9 @@ def merge(catalog, batch):
             require(not (old.get('version')==version and same),'同一版本没有实质变化')
             target=a
         require(day>=last,'不覆盖更新的批次')
+        for key in ('sectors','directions'):
+            if key in fields and key in target:
+                require(set(target[key].split(',')) <= set(fields[key].split(',')), '须保留原标签')
         target.update(fields)
         require(target['group'] in groups and target['kind'] in TYPES,'未知分类')
         require(set(target['mode'])<=set(out['modes']) and target['mode'],'未知接口')
@@ -149,7 +152,15 @@ def merge(catalog, batch):
 
 def run(root, batch, apply):
     baseline=read(root/'data/catalog.json')
+    from research import selected
     result=merge(baseline,batch)
+    curated = selected(root).values()
+    names = {normalized(n) for n,u in curated}
+    links = {identity(u) for n,u in curated}
+    for t in result['items'][len(baseline['items']):]:
+        require(normalized(t['name']) not in names and identity(t['url']) not in links,
+                '已在专项或精选清单收录，请核对原记录')
+        require(t.get('directions'),'新增资源需指定研究方向')
     if result==baseline:
         print('No change. No files written.')
         return
