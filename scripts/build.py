@@ -87,6 +87,8 @@ def renderMD():
 
 <sub>{'交互图谱正在等待所有者设置访问密码。' if json.loads((R/'assets/lock.json').read_text(encoding='utf-8'))==dict(state='pending') else '交互图谱需要访问密码。'}下方分类清单、代码和数据均可公开查阅。</sub>
 
+**[2026 科研开源项目 TOP 50](TOP50.md)**　·　按研究任务选工具，查看推荐顺序与试用方法
+
 ## 常用入口
 
 | 研究任务 | 工具清单 | 快速开始 |
