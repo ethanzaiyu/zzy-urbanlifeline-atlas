@@ -27,7 +27,7 @@ jobs:
           set -euo pipefail
           test "$(git rev-parse HEAD^)" = "$BEFORE"
           test "$(git diff --name-only "$BEFORE" HEAD)" = data/radar.json
-          git diff --exit-code --quiet origin/gh-pages HEAD -- README.md UPDATES.md data/catalog.json data/tools.csv index.html scripts/layout.html assets topics
+          git diff --exit-code --quiet origin/gh-pages HEAD -- README.md UPDATES.md RESEARCH.md TUNNELS.md BRIDGES.md WATER.md DRAINAGE.md GAS.md data/catalog.json data/tools.csv index.html scripts/layout.html assets topics
           python3 -B scripts/radar.py --apply
           python3 -B scripts/check.py
           node scripts/test-ui.cjs
@@ -35,7 +35,7 @@ jobs:
         id: save
         run: |
           set -euo pipefail
-          files=(README.md UPDATES.md data/catalog.json data/tools.csv index.html scripts/layout.html topics)
+          files=(README.md UPDATES.md RESEARCH.md TUNNELS.md BRIDGES.md WATER.md DRAINAGE.md GAS.md data/catalog.json data/tools.csv index.html scripts/layout.html topics)
           git add -- "${files[@]}"
           if git diff --cached --quiet; then
             echo "changed=no" >> "$GITHUB_OUTPUT"

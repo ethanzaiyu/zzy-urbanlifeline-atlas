@@ -77,3 +77,7 @@
 | 28 | [PHMSA Pipeline Risk](https://github.com/kentvalerach/phmsa-pipeline-risk) | 94 | 按时间留出测试集，检查风险排序稳定性。比较事故率时需统一管长等暴露指标。 |
 | 29 | [Gas Pipeline Data](https://github.com/mitroe813/gas_pip2data) | 96 | 借鉴在役管道环焊缝检测样本的筛选方法，评估样本选择偏差。 |
 | 30 | [FDS](https://github.com/firemodels/fds) | 98 | 研究火灾烟气与热环境。低速流动模型不用于爆炸冲击波计算。 |
+
+<!-- research-links -->
+
+[按研究方向找软件](RESEARCH.md)

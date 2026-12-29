@@ -368,3 +368,7 @@
 [与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=history) · [回目录 ↑](#按工况找数据)
 
 </details>
+
+<!-- research-links -->
+
+[按研究方向找软件](RESEARCH.md)

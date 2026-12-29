@@ -91,9 +91,13 @@
 | `date`、`items` | 本次核对日期 YYYY-MM-DD 和条目数组 |
 | `op`、`name`、`url` | `add` 或 `update`，名称与上游 HTTPS 直链，更新时沿用原名称和地址 |
 | `version`、`source`、`why` | 可核对的版本、提交或记录号，证据直链与收录理由 |
-| `fields` | 新项需包含 `group kind mode use check license terms`。可加 `alias guide note compare special`。更新仅填变化字段，保留原分类与核查方式 |
+| `fields` | 新项需包含 `group kind mode use check license terms`。可加 `alias guide note compare special sectors directions`。更新仅填变化字段，保留原分类与核查方式 |
 
 `check` 沿用「仓库」「页面」「索引」。`group`、`mode` 和 `kind` 沿用现有目录。自动批次仅允许无查询串的公开 HTTPS 地址，不改变原分类、不下架资源、不写入安装命令。
+
+每周检索五个专项和[研究方向](RESEARCH.md)。入选软件应有明确开源许可、可检查的代码、复现实例和维护依据。核对仓库 ID、旧名和迁移历史，排除镜像、重复分支和无实质内容的项目。先对照主目录、专项精选和 TOP50。已有主记录用 update 补标签，保留原标签。仅在精选中已有的项目不重复新增。
+
+新增项必须写入 fields.directions，适用时填写 fields.sectors。用英文逗号连接多个代码，不含空格。专项代码依次为 tunnel、bridge、water、drainage、gas。方向代码见 [research.py](scripts/research.py) 的 ROWS，例如隧道与燃气共用的火灾研究软件可填 `"sectors":"tunnel,gas","directions":"fire,gas"`。专项原编号保持不变，新条目列于持续补充区。源文件仅提交 data/radar.json，等待上批生成和发布完成再投下一批。
 
 本地可在仓库根目录预检批次，需要 Python 3.9+ 与 Node.js 18+。
 

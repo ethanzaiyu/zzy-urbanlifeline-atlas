@@ -89,13 +89,15 @@ def renderMD():
 
 ## 研究专项
 
+**[按研究方向找软件](RESEARCH.md)** · 从研究问题进入精选工具、验证方法和完整分类
+
 | 专项 | 研究方向 | 入口 |
 | --- | --- | --- |
-| 01 隧道 | 车辆轨迹重构、火灾与烟气、结构巡检 | [隧道专题 · 36 项](TUNNELS.md) |
-| 02 桥梁 | 健康监测、结构分析、实桥与试验对比 | [桥梁档案 · {len(studies)} 份](BRIDGES.md) · [模态识别](topics/shm.md) · [车桥耦合](topics/bridge.md) |
-| 03 供水 | 管网运行与漏损监测 | [供水专题 · 30 项](WATER.md) |
-| 04 排水 | 雨洪模拟与内涝监测 | [排水专题 · 30 项](DRAINAGE.md) |
-| 05 燃气 | 管网泄漏与风险预警 | [燃气专题 · 30 项](GAS.md) |
+| 01 隧道 | 车辆轨迹重构、火灾与烟气、结构巡检 | [隧道专题](TUNNELS.md) |
+| 02 桥梁 | 健康监测、结构分析、实桥与试验对比 | [桥梁专项与档案 · {len(studies)} 份](BRIDGES.md) · [模态识别](topics/shm.md) · [车桥耦合](topics/bridge.md) |
+| 03 供水 | 管网运行与漏损监测 | [供水专题](WATER.md) |
+| 04 排水 | 雨洪模拟与内涝监测 | [排水专题](DRAINAGE.md) |
+| 05 燃气 | 管网泄漏与风险预警 | [燃气专题](GAS.md) |
 
 **[2026 科研开源项目 TOP 50](TOP50.md)**　·　按研究任务选工具，查看推荐顺序与试用方法
 
@@ -240,5 +242,6 @@ body{margin:0;padding:12px;font:14px/1.5 system-ui;background:#e5eaf4;color:#132
 </main></html>
 '''.replace('__REV__',rev))
 if __name__=='__main__':
- renderMD();renderStudies();renderCSV();renderWeb()
+ from research import render
+ renderMD();renderStudies();renderCSV();render(R,data);renderWeb()
  print('Built',N,'entries in',G,'groups and',T,'workflows.',dict(ck))
