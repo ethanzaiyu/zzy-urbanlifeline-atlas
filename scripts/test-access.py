@@ -54,7 +54,7 @@ with tempfile.TemporaryDirectory(prefix="atlas-browser-") as new:
         assert tab.input_value('#first')==tab.input_value('#second')==''
         url=urlsplit(tab.locator('#publish').get_attribute('href'))
         fields=parse_qs(url.query)
-        assert url.netloc=='github.com' and url.path=='/ethanzaiyu/zzy-bridge-oss-list/new/main'
+        assert url.netloc=='github.com' and url.path=='/ethanzaiyu/zzy-urbanlifeline-atlas/new/main'
         blob=fields['value'][0]
         assert password not in blob and fields['filename']==['data/atlas-access.json']
         assert set(json.loads(blob))=={'public','lock'}

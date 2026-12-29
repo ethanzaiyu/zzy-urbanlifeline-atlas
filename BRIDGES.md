@@ -1,6 +1,6 @@
 # 桥梁监测与试验档案
 
-[并排比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges) · [返回图谱](README.md) · [全部档案 CSV](data/bridges.csv) · [布点核查表](data/field-template.csv)
+[并排比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges) · [返回图谱](README.md) · [全部档案 CSV](data/bridges.csv) · [布点核查表](data/field-template.csv)
 
 按证据类型选数据。这里收录在役监测、受控试验、模型试件、现场检测、工程报告与历史案例，同一座桥可以有多个研究阶段。主记录和补充材料均可直接打开。
 
@@ -45,7 +45,7 @@
 | 可以研究 | 把整次开桥作为分组单元，控制开度和气象后检查异常能否跨事件复现。 |
 | 不能据此推断 | 64 次开桥不能视作 64 次独立断裂。未确认断裂时标前，不能估算预警提前量。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=van) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=van) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -65,7 +65,7 @@
 | 可以研究 | 按试次留出数据，在相同测点预算下比较不同布点方案，再逐个屏蔽通道检查鲁棒性。 |
 | 不能据此推断 | 基础已变更，受控激振与在役车流的条件不同。损伤阶段标签不能给出实桥垮塌触发时刻。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=hell) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=hell) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -85,7 +85,7 @@
 | 可以研究 | 参考同一位置配置多测轴的做法，区分单轴故障与整点通信故障，设计震后事件报告。 |
 | 不能据此推断 | 15 个位置与 33 个加速度计口径不同。该桥的通道配置和触发规则不能直接套用到其他桥梁。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=galena) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=galena) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -105,7 +105,7 @@
 | 可以研究 | 在一种激励下选点，留出另一种激励复核。相同通道预算下比较异常定位与位移重构。 |
 | 不能据此推断 | 截面变化属于受控模拟损伤。模型车和试件的响应幅值、频率及触发时间不能直接换算到在役实桥。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=q235) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=q235) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -125,7 +125,7 @@
 | 可以研究 | 复现各类通道读取和绘图，核查量纲、符号与时间轴，为台架数据导入做准备。 |
 | 不能据此推断 | 单次加载无法评估长期漂移或跨季节误报率。仓库公开不表示全量观测已随代码发布。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=munich) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=munich) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -145,7 +145,7 @@
 | 可以研究 | 按整座桥留出，比较单一检测方法与多源融合对不同深度脱层的识别能力。 |
 | 不能据此推断 | 同一桥面的相邻像素与测点不能算独立桥样本。局部缺陷图不能直接给出全桥承载力或失效时间。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=sdnet) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=sdnet) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -165,7 +165,7 @@
 | 可以研究 | 固定停载位置比较应变变化，再检查独立车次的振动特征是否支持相同判断。 |
 | 不能据此推断 | 静载应变和过车加速度来自不同试验，不宜直接拼成同步多通道样本。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=rt345) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=rt345) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -185,7 +185,7 @@
 | 可以研究 | 分开建模季节性变化与受控损伤，用共同参考通道对齐不同批次振型。 |
 | 不能据此推断 | 291 个自由度不能当作同步安装的 291 台传感器。人工降墩记录也不能替代实际场地土参数。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=z24) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=z24) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -205,7 +205,7 @@
 | 可以研究 | 将实测点匹配至模型节点和自由度，按加固阶段与温度分组，用留出车次检查虚拟传感。 |
 | 不能据此推断 | 加固前后可比较状态变化。数据窗口不覆盖所有车次，模型输出不能当作实测缺失段。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=kw51) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=kw51) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -225,7 +225,7 @@
 | 可以研究 | 固定激励类型比较各损伤阶段传递特性，用轨道车辆位置区分过车影响。 |
 | 不能据此推断 | 速度和加速度不能直接比较幅值。研究模型桥的加载阶段不能换算为在役桥事故发生概率。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=openload) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=openload) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -245,7 +245,7 @@
 | 可以研究 | 固定荷载类别考察温度影响，对比倾角与应变的重复性。 |
 | 不能据此推断 | 发布说明未给出已确认损伤序列，不能把不同载荷直接标成不同损伤等级。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=box) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=box) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -265,7 +265,7 @@
 | 可以研究 | 配对风速、波浪和桥梁低频响应，测试海况改变引起的误报。 |
 | 不能据此推断 | 降采样数据不能恢复原始高频冲击。浮箱支承下的响应不能直接外推至陆上固定墩桥。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=berg) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=berg) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -285,7 +285,7 @@
 | 可以研究 | 按风向和风速分层建立低频振动基线，跨年份检验误报。 |
 | 不能据此推断 | 两个加速度测点难以支持任意局部损伤定位。公开文件无法还原高频瞬态。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=gjem) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=gjem) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -305,7 +305,7 @@
 | 可以研究 | 对齐水文与气象变量，做缺失敏感性分析，检查环境变化下的特征漂移。 |
 | 不能据此推断 | 代理水位不能作为桥址实测水深或冲刷深度，汇总值不能验证毫秒级触发。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=flood) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=flood) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -325,7 +325,7 @@
 | 可以研究 | 把龄期、温度和动力特性联合分析，避免把正常硬化误判为结构异常。 |
 | 不能据此推断 | 施工状态与成桥加载试验的边界不同。不同阶段的通道不能仅凭同名拼接。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=early) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=early) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -345,7 +345,7 @@
 | 可以研究 | 按试次对比局部应变和整体位移变化，为传力路径假设提供对照。 |
 | 不能据此推断 | 缺少相似关系和边界对应时，无法把试件响应幅值或时标直接移用于实桥。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=truss) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=truss) · [回目录 ↑](#按工况找数据)
 
 </details>
 
@@ -365,6 +365,6 @@
 | 可以研究 | 按桥型和破坏路径建立情景清单，明确每个机理需要的独立观测。 |
 | 不能据此推断 | 案例条目不能冒充传感器波形、独立负例或总体暴露量，不能据此估算漏报率或事故率。 |
 
-[与另一份档案比较](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=history) · [回目录 ↑](#按工况找数据)
+[与另一份档案比较](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=history) · [回目录 ↑](#按工况找数据)
 
 </details>

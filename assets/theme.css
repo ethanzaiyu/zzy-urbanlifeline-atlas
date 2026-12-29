@@ -140,3 +140,11 @@ dialog.wide{width:min(780px,94vw)}dialog::backdrop{background:#0d204d5c;backdrop
 @media(max-width:420px){.head{gap:5px}.head .brand{font-size:clamp(15px,4.45vw,18px);gap:4px;letter-spacing:-.6px}.head .logo{width:25px}.head .controls{gap:0}}
 @media(max-width:354px){.head .logo{display:none}.head .controls button{width:34px}}
 @media(min-width:761px) and (max-width:1050px){.head{gap:12px}.head .brand{font-size:17px}.head nav{gap:11px}.head #git{display:none}}
+.specialties{margin:22px 0 0}
+.specialty-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:12px}
+.specialty-grid>*{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:4px;padding:14px 18px;border-radius:13px;border:1px solid var(--line);background:var(--card);color:var(--muted);text-decoration:none;min-width:0}
+.specialty-grid>:is(a,button){background:var(--tint);color:var(--blue)}
+.specialty-grid>:is(a,button):hover{border-color:currentColor}
+.specialty-grid strong{font-size:17px}
+.specialty-grid small{font-size:13px;white-space:nowrap}
+@media(max-width:625px){.specialties{margin-top:16px}.specialty-grid{gap:4px;margin-top:8px}.specialty-grid>*{padding:10px 0;align-items:center;border-radius:9px}.specialty-grid strong{font-size:15px}.specialty-grid small{font-size:clamp(10px,2.7vw,12px)}}

@@ -80,7 +80,7 @@ function startOwnerSetup(){
       const profile=await task
       if(attempt!==version)return
       payload=JSON.stringify(profile)
-      const github=new URL('https://github.com/ethanzaiyu/zzy-bridge-oss-list/new/main')
+      const github=new URL('https://github.com/ethanzaiyu/zzy-urbanlifeline-atlas/new/main')
       github.searchParams.set('filename','data/atlas-access.json')
       github.searchParams.set('value',payload)
       $('publish').href=github.href

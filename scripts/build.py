@@ -5,7 +5,7 @@ from html import escape as h
 import csv,json,re,sys,hashlib,subprocess
 from collections import Counter
 R=Path(__file__).resolve().parents[1]
-url='https://github.com/ethanzaiyu/zzy-bridge-oss-list'
+url='https://github.com/ethanzaiyu/zzy-urbanlifeline-atlas'
 data=json.loads((R/'data/catalog.json').read_text(encoding='utf-8'))
 groups,items,routes,focus,modes=(data[k] for k in ['groups','items','routes','focus','modes'])
 N,G,F,T=map(len,[items,groups,focus,routes])
@@ -45,7 +45,7 @@ for b in studies:
   assert title and src.startswith('https://') and urlsplit(src).hostname
 n_index=ck['索引']
 pending=f'另有 {n_index} 个入口仅核对发布方索引，尚未逐页打开。' if n_index else ''
-weburl='https://ethanzaiyu.github.io/zzy-bridge-oss-list/'
+weburl='https://ethanzaiyu.github.io/'+url.rsplit('/',1)[-1]+'/'
 def link(n):return '['+n+']('+by[n]['url']+')'
 def interfaces(t):return ' · '.join(modes[k] for k in t['mode'])
 def output(path,text):
@@ -87,7 +87,15 @@ def renderMD():
 
 <sub>{'交互图谱正在等待所有者设置访问密码。' if json.loads((R/'assets/lock.json').read_text(encoding='utf-8'))==dict(state='pending') else '交互图谱需要访问密码。'}下方分类清单、代码和数据均可公开查阅。</sub>
 
-**[隧道研究专题 · 36 项](TUNNELS.md)**　·　车辆轨迹重构、火灾与烟气、结构巡检
+## 研究专项
+
+| 专项 | 研究方向 | 入口 |
+| --- | --- | --- |
+| 01 隧道 | 车辆轨迹重构、火灾与烟气、结构巡检 | [隧道专题 · 36 项](TUNNELS.md) |
+| 02 桥梁 | 健康监测、结构分析、实桥与试验对比 | [桥梁档案 · {len(studies)} 份](BRIDGES.md) · [模态识别](topics/shm.md) · [车桥耦合](topics/bridge.md) |
+| 03 供水 | 管网运行与漏损监测 | 待补充 |
+| 04 排水 | 雨洪模拟与内涝监测 | 待补充 |
+| 05 燃气 | 管网泄漏与风险预警 | 待补充 |
 
 **[2026 科研开源项目 TOP 50](TOP50.md)**　·　按研究任务选工具，查看推荐顺序与试用方法
 
