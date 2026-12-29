@@ -108,7 +108,7 @@ const phone=window.matchMedia('(max-width:625px)')
 const tablet=window.matchMedia('(max-width:890px)')
 const simple=(n,d=1)=>Number.isSafeInteger(+n)&&+n>0?+n:d
 const valid=(m,k)=>k&&Object.hasOwn(m,k)
-const homeLink='https://ethanzaiyu.github.io/zzy-bridge-oss-list/'
+const homeLink='https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/'
 // A narrow screen and a desktop can have different preferences on one device.
 const layoutKey=()=>tablet.matches?'narrow':'wide'
 const layouts={narrow:!!restore('compact-narrow',true),wide:!!restore('compact-wide',false)}
@@ -387,7 +387,7 @@ function menu(k){
  }
  const links=[['updates','最近更新','list'],['datasets','数据集','data'],['focus','全部精选工具','focus'],['recent','最近打开','list'],['saved','我的收藏','book']]
  if(plans.length)links.unshift(['plan','自建计划','paper'])
- popup(k,'更多功能',links.map(([v,t,k])=>pageButton(v,t,k).replace('<button ','<button class="menuItem" ')).join('')+'<button class="menuItem" data-popup="topics">'+icon('grid')+'全部研究方向</button><button class="menuItem" data-popup="sheet">'+icon('paper')+'布点核查表</button><button class="menuItem" data-popup="notes">'+icon('info')+'收录说明</button><a class="menuItem" href="https://github.com/ethanzaiyu/zzy-bridge-oss-list" target="_blank" rel="noopener noreferrer">'+icon('git')+'GitHub 仓库 ↗</a>')
+ popup(k,'更多功能',links.map(([v,t,k])=>pageButton(v,t,k).replace('<button ','<button class="menuItem" ')).join('')+'<button class="menuItem" data-popup="topics">'+icon('grid')+'全部研究方向</button><button class="menuItem" data-popup="sheet">'+icon('paper')+'布点核查表</button><button class="menuItem" data-popup="notes">'+icon('info')+'收录说明</button><a class="menuItem" href="https://github.com/ethanzaiyu/zzy-urbanlifeline-atlas" target="_blank" rel="noopener noreferrer">'+icon('git')+'GitHub 仓库 ↗</a>')
 }
 function pair(){return [studyMap.get(state.left),studyMap.get(state.right)]}
 function renderCompare(){

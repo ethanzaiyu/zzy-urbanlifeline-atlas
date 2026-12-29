@@ -1,4 +1,4 @@
-name: Bridge Atlas · 核验与发布
+name: UrbanLifeline Atlas · 核验与发布
 on:
   push:
     branches: [main]
@@ -10,7 +10,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.repository == 'ethanzaiyu/zzy-bridge-oss-list' && github.ref == 'refs/heads/main'
+    if: github.repository == 'ethanzaiyu/zzy-urbanlifeline-atlas' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -62,7 +62,7 @@ jobs:
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
           rev=$(sha256sum index.html | cut -c1-12)
           for i in {1..32}; do
-            if curl -fsS --max-time 12 "https://ethanzaiyu.github.io/zzy-bridge-oss-list/?rev=$rev&attempt=$i" -o "$RUNNER_TEMP/site.html" && cmp -s index.html "$RUNNER_TEMP/site.html"; then
+            if curl -fsS --max-time 12 "https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/?rev=$rev&attempt=$i" -o "$RUNNER_TEMP/site.html" && cmp -s index.html "$RUNNER_TEMP/site.html"; then
               echo "已核对在线图谱 $rev" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

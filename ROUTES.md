@@ -1,6 +1,6 @@
 # 研究路线
 
-[首页](README.md) · [按任务搜索](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) · [全部工具](data/tools.csv)
+[首页](README.md) · [按任务搜索](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways) · [全部工具](data/tools.csv)
 
 展开一个任务即可查看输入、步骤和验收条件。
 
@@ -14,7 +14,7 @@
 - **步骤**　先核对时钟和采样率，按环境分层提取频谱，用两种辨识方法复查频率和振型。拉索另核边界、垂度和弯曲刚度。
 - **验收**　交付稳定图、模态配对和不确定性。KW51 练习桥梁模态，索力必须另与同索张拉或标定记录对照。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=1) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=1) · [回到顶部](#研究路线)
 
 </details>
 
@@ -28,7 +28,7 @@
 - **步骤**　检查掉线、重复与跳变，再用同类点位和温度作对照。区分传感器拆换、真实事件与环境响应，单独存放修正序列。
 - **验收**　按设备留出已知故障，报告每设备日误报、检出延迟和漏报。保留未失效设备的删失信息。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=2) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=2) · [回到顶部](#研究路线)
 
 </details>
 
@@ -42,7 +42,7 @@
 - **步骤**　先核对帧时间，再做内外参标定和极线校正。跟踪桥面和参考点，三角化后三维坐标转到桥梁坐标系。
 - **验收**　报告重投影误差、静止段漂移、毫米级绝对误差和相位差。按距离与光照分别列出失效片段。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=3) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=3) · [回到顶部](#研究路线)
 
 </details>
 
@@ -56,7 +56,7 @@
 - **步骤**　先重建和配准，再按构件标注，用独立桥梁验证病害识别。热像和雷达按可用条件另作对照，仿真回波单列。
 - **验收**　交付病害坐标、可检尺寸与漏检样本。可见裂缝及内部脱空分开验收，不能仅靠照片认定内部缺陷。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=4) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=4) · [回到顶部](#研究路线)
 
 </details>
 
@@ -70,7 +70,7 @@
 - **步骤**　对照开路与带载工况，再将等效源接入整流储能电路。实测同步电压电流，按同一工作周期积分能量。
 - **验收**　给出母线可用能量、负载能耗、启动与最低电压。峰值功率不能证明持续供电，实测和仿真分列。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=5) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=5) · [回到顶部](#研究路线)
 
 </details>
 
@@ -84,7 +84,7 @@
 - **步骤**　统一加速度单位和场地条件，批量求响应，用适配桥型的易损性关系估算通行能力，再模拟绕行与修复。
 - **验收**　同时提交单桥响应复核、损伤概率、路网可达率和恢复曲线。单独做脆弱性与抢修顺序敏感性分析。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=6) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=6) · [回到顶部](#研究路线)
 
 </details>
 
@@ -98,7 +98,7 @@
 - **步骤**　先用移动静载核对影响线，逐步加入车体动力和路面激励。校对实测应力时程后提取雨流循环。
 - **验收**　核对反力平衡、动态放大、循环矩阵与疲劳曲线适用性。单独列出超载和缺测对结果的影响。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=7) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=7) · [回到顶部](#研究路线)
 
 </details>
 
@@ -112,7 +112,7 @@
 - **步骤**　先验证静态三分力与网格敏感性，再耦合位移和气动力。用公开实桥记录练习分风向统计。
 - **验收**　报告无量纲系数、关键频率、耦合收敛和独立风洞或实桥对照，不把算例结果直接当作设计值。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=8) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=8) · [回到顶部](#研究路线)
 
 </details>
 
@@ -126,7 +126,7 @@
 - **步骤**　先查孤立管段、错接和高程基准，分场次校准管网。把溢流过程映射到地表模型，显式记录交换方式。
 - **验收**　分别验收管网连续性误差、峰值、峰现时间、淹没深度与范围。用未参与校准的降雨场次复核。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=9) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=9) · [回到顶部](#研究路线)
 
 </details>
 
@@ -140,7 +140,7 @@
 - **步骤**　用水力模型筛查漏损候选段，再与雷达、物探和工单证据空间匹配。将渗流、土体流失与地表变形分开论证。
 - **验收**　分别报告漏点定位偏差和独立开挖或检测结果。漏损概率不能直接换算成塌陷概率。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=10) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=10) · [回到顶部](#研究路线)
 
 </details>
 
@@ -154,7 +154,7 @@
 - **步骤**　独立运行烟气和疏散算例，按相同空间基准和时钟映射能见度、温度与轨迹。明确数据接口和插值假设。
 - **验收**　检查网格与时间步敏感性、探头时程和出口通行量。使用项目批准的适用判据，由专业人员复核。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=11) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=11) · [回到顶部](#研究路线)
 
 </details>
 
@@ -168,7 +168,7 @@
 - **步骤**　原文件只读，记录哈希和显示时间戳。通过共享事件同步机位，把观察、推断和无法辨认的区间分开。
 - **验收**　每个关键事件保留原视频、帧时间、位置与同步误差。无几何与时间标定时不报告精确速度或长度。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=12) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=12) · [回到顶部](#研究路线)
 
 </details>
 
@@ -182,7 +182,7 @@
 - **步骤**　先映射构件与点位，再接入模拟遥测，验证时间戳、缺测标记和历史回放。模型交换和坐标转换单独验收。
 - **验收**　随机抽取构件核查对应传感器，演练离线、乱序和复位。没有新数据时必须显示过期状态。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=13) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=13) · [回到顶部](#研究路线)
 
 </details>
 
@@ -196,7 +196,7 @@
 - **步骤**　拆分结论、引文和数据主张，逐句核实来源。独立重算主要结果，区分读过代码、运行原程序与汇总复算。
 - **验收**　交付原文位置、依据、最低修改和验收条件。题录命中只证明记录存在，保密稿严禁擅自外发。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=14) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=14) · [回到顶部](#研究路线)
 
 </details>
 
@@ -210,7 +210,7 @@
 - **步骤**　先用公开术语核对专利族和权利要求。参数化绘制部件与装配，逐项对照技术效果和实施例依据。
 - **验收**　核对图号、部件号、权利要求与实施例。缺失的实测项列为待验证，保留仿真条件与实测来源。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=15) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=15) · [回到顶部](#研究路线)
 
 </details>
 
@@ -224,7 +224,7 @@
 - **步骤**　离线分块并保存页码与来源。Apple Silicon 可选 MLX LM，其他工作站按硬件选后端。接口与依赖隔离部署。
 - **验收**　检查引用能否回到原页、旧版误用、未命中时的拒答、延迟和内存峰值。容器路线按操作系统选择。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=16) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=16) · [回到顶部](#研究路线)
 
 </details>
 
@@ -238,7 +238,7 @@
 - **步骤**　先按桥、日期或独立加载场次留出盲测集，再在训练集内选点。相同预算比较人工、均匀和算法布点，逐点模拟失效。用独立标注划分有效负例和不确定时间段。
 - **验收**　分别报告重构误差、事件漏检数、每有效监测日的误报数、触发时差和失效后退化。没有独立事件时刻就不估提前量。受控损伤不能算作实际垮塌检出。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=17) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=17) · [回到顶部](#研究路线)
 
 </details>
 
@@ -252,7 +252,7 @@
 - **步骤**　保留原始时间戳，先查重复、缺口、乱序和饱和，再用共同事件估计各设备时间偏移及漂移。重采样前检查抗混叠滤波，另存处理参数和有效区间。
 - **验收**　用未参与校正的同步脉冲复核残差，按通道给出偏差分布、丢样数和时钟重启记录。时间不确定度大于待比较时差时，不推断响应先后。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=18) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=18) · [回到顶部](#研究路线)
 
 </details>
 
@@ -266,7 +266,7 @@
 - **步骤**　先统一红外图、雷达剖面和冲击回波测点的空间定位。留出整座桥，在其余桥上分别训练单模态和融合模型。对预处理数据按原桥号与位置查重。
 - **验收**　逐桥给出混淆矩阵、不同深度的漏检和定位偏差。单列坐标对不齐与缺测区域。若加铺层与训练样本条件不同，另行验证。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=19) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=19) · [回到顶部](#研究路线)
 
 </details>
 
@@ -280,6 +280,6 @@
 - **步骤**　区分自由场地震输入、结构响应和平台事件。先通过独立记录检查时钟、量程和方向，用明确标注的仿真演练数据接入，再用已知事件复核报告。
 - **验收**　报告本地触发、网关接收和平台显示的时间差，逐项说明数据质量、未覆盖测点和模型假设。自动报告供专业复核，不自动给出通行结论。
 
-[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=20) · [回到顶部](#研究路线)
+[在图谱打开此路线 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=20) · [回到顶部](#研究路线)
 
 </details>

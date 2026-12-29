@@ -1,4 +1,4 @@
-<a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/">
+<a href="https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/small.svg">
     <img src="assets/cover.svg" width="100%" alt="UrbanLifeline Atlas · 城市生命线科研工具图谱">
@@ -6,14 +6,22 @@
 </a>
 
 <p align="center">
-  <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/"><strong>打开在线图谱 ↗</strong></a>　·　<a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all">搜索 432 项资源</a>　·　<a href="ROUTES.md">实战路线 20</a>　·　<a href="BRIDGES.md">桥梁档案 17</a>
+  <a href="https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/"><strong>打开在线图谱 ↗</strong></a>　·　<a href="https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=all">搜索 432 项资源</a>　·　<a href="ROUTES.md">实战路线 20</a>　·　<a href="BRIDGES.md">桥梁档案 17</a>
 </p>
 
-[最近更新 ↗](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=updates)　·　[收录记录](UPDATES.md)　·　2026-12-18
+[最近更新 ↗](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=updates)　·　[收录记录](UPDATES.md)　·　2026-12-18
 
 <sub>交互图谱需要访问密码。下方分类清单、代码和数据均可公开查阅。</sub>
 
-**[隧道研究专题 · 36 项](TUNNELS.md)**　·　车辆轨迹重构、火灾与烟气、结构巡检
+## 研究专项
+
+| 专项 | 研究方向 | 入口 |
+| --- | --- | --- |
+| 01 隧道 | 车辆轨迹重构、火灾与烟气、结构巡检 | [隧道专题 · 36 项](TUNNELS.md) |
+| 02 桥梁 | 健康监测、结构分析、实桥与试验对比 | [桥梁档案 · 17 份](BRIDGES.md) · [模态识别](topics/shm.md) · [车桥耦合](topics/bridge.md) |
+| 03 供水 | 管网运行与漏损监测 | 待补充 |
+| 04 排水 | 雨洪模拟与内涝监测 | 待补充 |
+| 05 燃气 | 管网泄漏与风险预警 | 待补充 |
 
 **[2026 科研开源项目 TOP 50](TOP50.md)**　·　按研究任务选工具，查看推荐顺序与试用方法
 
@@ -21,15 +29,15 @@
 
 | 研究任务 | 工具清单 | 快速开始 |
 | --- | --- | --- |
-| 结构健康监测 | [模态识别](topics/shm.md) · [布点采集](topics/placement.md) | [比较实桥与模型](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges&left=galena&right=q235) |
-| 桥梁分析 | [有限元](topics/fem.md) · [车桥耦合](topics/bridge.md) | [抗震与韧性](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=6) |
-| 现场检测 | [双目测量](topics/vision.md) · [无损检测](topics/inspect.md) | [桥面脱层](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=19) |
-| 智能传感 | [压电俘能](topics/energy.md) · [物联网](topics/iot.md) | [自供电节点](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=5) |
-| 学术成果 | [论文与专利](topics/papers.md) · [绘图](topics/write.md) | [论文预审](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways&route=14) |
+| 结构健康监测 | [模态识别](topics/shm.md) · [布点采集](topics/placement.md) | [比较实桥与模型](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges&left=galena&right=q235) |
+| 桥梁分析 | [有限元](topics/fem.md) · [车桥耦合](topics/bridge.md) | [抗震与韧性](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=6) |
+| 现场检测 | [双目测量](topics/vision.md) · [无损检测](topics/inspect.md) | [桥面脱层](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=19) |
+| 智能传感 | [压电俘能](topics/energy.md) · [物联网](topics/iot.md) | [自供电节点](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=5) |
+| 学术成果 | [论文与专利](topics/papers.md) · [绘图](topics/write.md) | [论文预审](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways&route=14) |
 
 ## 目录
 
-展开主题，点击方向查看独立清单。也可以[按软件名搜索替代方案](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all&flag=compare)。
+展开主题，点击方向查看独立清单。也可以[按软件名搜索替代方案](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=all&flag=compare)。
 
 <a name="shm"></a><a name="placement"></a><a name="quality"></a><a name="fatigue"></a><a name="bridge"></a><a name="fem"></a><a name="mesh"></a><a name="wind"></a>
 <details>
@@ -97,6 +105,6 @@
 
 ---
 
-[优先试用 20 项](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=focus) · [数据集](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
+[优先试用 20 项](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=focus) · [数据集](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=datasets) · [布点表](data/field-template.csv) · [离线版](index.html) · [CSV](data/tools.csv) · [核验与维护](METHOD.md)
 
 <sub>初始核对 2026-12-18 · 355 个公开仓库与 76 个网页入口。另有 1 个入口仅核对发布方索引，尚未逐页打开。数据及模型另核许可。交互版启用后可下载 HTML 离线解锁。</sub>

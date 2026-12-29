@@ -48,7 +48,7 @@ function pending(){
   const content=`<section id="awaiting">
 <h1>图谱访问密码设置中</h1>
 <p>交互图谱暂未开放。你仍可在公开仓库按研究方向查找工具和数据集。</p>
-<a id="open" style="display:grid;place-items:center;text-decoration:none" href="https://github.com/ethanzaiyu/zzy-bridge-oss-list#目录">浏览公开清单 ↗</a>
+<a id="open" style="display:grid;place-items:center;text-decoration:none" href="https://github.com/ethanzaiyu/zzy-urbanlifeline-atlas#目录">浏览公开清单 ↗</a>
 <small>仓库所有者可在<a style="color:var(--accent)" href="./setup.html?v=2">设置页</a>创建访问密码</small>
 </section>
 </main>

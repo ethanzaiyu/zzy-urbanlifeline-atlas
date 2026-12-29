@@ -1,20 +1,20 @@
 # 收录、核查与复现
 
-[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) · [返回图谱](README.md) · [实战路线](ROUTES.md) · [原始目录](data/catalog.json) · [CSV](data/tools.csv)
+[在线图谱](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/) · [返回图谱](README.md) · [实战路线](ROUTES.md) · [原始目录](data/catalog.json) · [CSV](data/tools.csv)
 
 ## 交互版访问
 
-所有者完成设置后，打开[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)或带有专题参数的链接时，输入分享人单独提供的访问密码。无需注册账户。点顶部锁形按钮或刷新页面可重新上锁。收藏与显示偏好仍留在本机。共享设备上注意清理浏览记录和收藏。
+所有者完成设置后，打开[在线图谱](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/)或带有专题参数的链接时，输入分享人单独提供的访问密码。无需注册账户。点顶部锁形按钮或刷新页面可重新上锁。收藏与显示偏好仍留在本机。共享设备上注意清理浏览记录和收藏。
 
 访问密码只用于交互页面。公开仓库中的代码、清单、CSV、分类文档和历史版本仍可读取。不要用本项目存放保密资料。旧版本与已下载的副本不受新设置约束。
 
 ## 快速使用
 
-- [首页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/) 只显示常用方向与少量精选条目。点「自定义」可替换六个入口。按键盘上的 `/` 聚焦搜索框。
-- [资源库](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=all) 支持搜索与组合筛选。窄屏默认每页 5 项紧凑列表，宽屏默认每页 10 项卡片。可切换「卡片 / 列表」，两种屏宽单独记住布局及每页数量。底部栏可直接跳页、调整数量，键盘左右键也能翻页。点名称访问上游，点详情查看许可与命令。
+- [首页](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/) 按隧道、桥梁、供水、排水、燃气排列研究专项，下方保留常用方向和精选条目。点「自定义」可替换六个入口。按键盘上的 `/` 聚焦搜索框。
+- [资源库](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=all) 支持搜索与组合筛选。窄屏默认每页 5 项紧凑列表，宽屏默认每页 10 项卡片。可切换「卡片 / 列表」，两种屏宽单独记住布局及每页数量。底部栏可直接跳页、调整数量，键盘左右键也能翻页。点名称访问上游，点详情查看许可与命令。
 - 「导出」可选择全部匹配结果或本页。搜索词留在当前浏览器会话，分享链接不携带搜索词。
-- [桥梁档案](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges) 点击 A、B 选择记录，按桥型、测点或适用边界对照。点击「分享」可复制当前组合的链接。布点核查表可按组展开。
-- [研究路线](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=ways) 可直接搜索任务或工具。点击路线查看步骤、收藏整组或复制任务。
+- [桥梁档案](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges) 点击 A、B 选择记录，按桥型、测点或适用边界对照。点击「分享」可复制当前组合的链接。布点核查表可按组展开。
+- [研究路线](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=ways) 可直接搜索任务或工具。点击路线查看步骤、收藏整组或复制任务。
 - 收藏、最近打开的项目名称、首页方向和外观偏好保存在本机浏览器中。首页的最近记录可以清除。本地 HTML 和在线版的浏览器存储可能互不相通。
 - 在 GitHub [目录](README.md#目录) 展开主题就能打开对应的独立清单。每个清单的资源名直接链接上游。交互版需要浏览器启用 JavaScript 和 Web Crypto。
 
@@ -50,7 +50,7 @@
 
 ## 桥梁档案如何使用
 
-[在线对比](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=bridges) · [档案与来源](BRIDGES.md) · [档案 CSV](data/bridges.csv) · [布点核查表](data/field-template.csv)
+[在线对比](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=bridges) · [档案与来源](BRIDGES.md) · [档案 CSV](data/bridges.csv) · [布点核查表](data/field-template.csv)
 
 档案按数据记录计数，与桥梁座数、事故数、传感器数量均不同。Galena Creek 收录的是系统设计报告，SDNET2021 为多座桥的现场检测资料。每份档案的结构、工况、测点与采样信息依据主记录和补充文献整理，研究建议与适用限制由编者归纳。未对所有原始文件解包复算。使用前核对版本、通道对应及使用条款。Z24 要求登记且对用途和转交有限制。
 
@@ -74,7 +74,7 @@
 
 ## 增量收录
 
-[最近更新](https://ethanzaiyu.github.io/zzy-bridge-oss-list/#view=updates) 按核对日期从新到旧排列。点击「详情」可查看改动、版本、原始证据和许可。GitHub [收录记录](UPDATES.md) 只列最近 20 个有变化的条目，避免首页变成长表。资料日期以条目为准，单条更新不会刷新其他工具或实桥档案的核对日期。
+[最近更新](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/#view=updates) 按核对日期从新到旧排列。点击「详情」可查看改动、版本、原始证据和许可。GitHub [收录记录](UPDATES.md) 只列最近 20 个有变化的条目，避免首页变成长表。资料日期以条目为准，单条更新不会刷新其他工具或实桥档案的核对日期。
 
 ### 筛选与复核
 
@@ -84,7 +84,7 @@
 
 ### 维护约定
 
-维护者通过 `main` 分支的 `data/radar.json` 提交单批公开变更。文件仅保留最新批次，全量目录保留在 [catalog.json](data/catalog.json)。历史批次和变更可查 Git 记录。无实质变化时无需写文件。仅修改该输入文件会触发[发布检查](https://github.com/ethanzaiyu/zzy-bridge-oss-list/actions/workflows/atlas-radar.yml)。
+维护者通过 `main` 分支的 `data/radar.json` 提交单批公开变更。文件仅保留最新批次，全量目录保留在 [catalog.json](data/catalog.json)。历史批次和变更可查 Git 记录。无实质变化时无需写文件。仅修改该输入文件会触发[发布检查](https://github.com/ethanzaiyu/zzy-urbanlifeline-atlas/actions/workflows/atlas-radar.yml)。
 
 | 字段 | 含义 |
 | --- | --- |
@@ -115,7 +115,7 @@ python3 scripts/build.py
 python3 scripts/check.py
 ```
 
-编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用、路线、档案与布点表字段，网页由 [模板](assets/template.html)、[样式表](assets/theme.css) 和 [交互脚本](assets/app.js) 生成。方向分册、路线和档案由构建程序同步生成。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。可运行 `node scripts/test-ui.cjs` 额外测试分页、筛选和对比。打开 [窄屏预览](https://ethanzaiyu.github.io/zzy-bridge-oss-list/scripts/layout.html) 可检查不同宽度下的布局。
+编辑 [catalog.json](data/catalog.json) 中的资源、方向、优先试用、路线、档案与布点表字段，网页由 [模板](assets/template.html)、[样式表](assets/theme.css) 和 [交互脚本](assets/app.js) 生成。方向分册、路线和档案由构建程序同步生成。检查主链接、分组、路线引用、包名、目录锚点和导出文件。不要在未重查来源时刷新核对日期。静态测试不发起外部请求。可运行 `node scripts/test-ui.cjs` 额外测试分页、筛选和对比。打开 [窄屏预览](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/scripts/layout.html) 可检查不同宽度下的布局。
 
 在线版从 `gh-pages` 分支根目录发布。更新主分支内容后，将审核过的网页同步到发布分支，并在 Actions 检查部署结果。个人工作材料不要同步到这些公开分支。
 
@@ -123,10 +123,10 @@ python3 scripts/check.py
 
 ### 设置或更换访问密码
 
-1. 仓库所有者打开[密码设置页](https://ethanzaiyu.github.io/zzy-bridge-oss-list/setup.html?v=2)，输入两次新密码，点「生成加密配置」。任意非空的单行密码都可以使用，页面不设长度上限，首尾空格会保留。短密码容易被猜到，建议使用独立的长密码。
+1. 仓库所有者打开[密码设置页](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/setup.html?v=3)，输入两次新密码，点「生成加密配置」。任意非空的单行密码都可以使用，页面不设长度上限，首尾空格会保留。短密码容易被猜到，建议使用独立的长密码。
 2. 点「前往 GitHub 保存」，用仓库所有者账号检查目标文件为 `data/atlas-access.json`，内容应为含 `public` 和 `lock` 的 JSON。如果编辑框为空，从设置页复制**加密配置**粘贴。切勿提交密码原文。
-3. 单独提交该文件到 `main`，在[发布记录](https://github.com/ethanzaiyu/zzy-bridge-oss-list/actions/workflows/atlas-access.yml)核对结果。也可以将下载的配置交给可信维护者代为发布。发布程序校验配置、更新两个分支并在成功时移除临时输入文件。若上次发布失败且临时文件仍存在，编辑该文件并重新提交。
-4. 刷新[在线图谱](https://ethanzaiyu.github.io/zzy-bridge-oss-list/)，使用新密码确认能打开。遗忘密码可重新设置，无法找回旧密码。
+3. 单独提交该文件到 `main`，在[发布记录](https://github.com/ethanzaiyu/zzy-urbanlifeline-atlas/actions/workflows/atlas-access.yml)核对结果。也可以将下载的配置交给可信维护者代为发布。发布程序校验配置、更新两个分支并在成功时移除临时输入文件。若上次发布失败且临时文件仍存在，编辑该文件并重新提交。
+4. 刷新[在线图谱](https://ethanzaiyu.github.io/zzy-urbanlifeline-atlas/)，使用新密码确认能打开。遗忘密码可重新设置，无法找回旧密码。
 
 设置页不收集密码。只有仓库所有者将配置提交到主分支才会触发自动更换。等待初次设置时，入口只显示提示。后续更新自动沿用当前配置。代码和源数据公开，可以自行重建图谱。此机制限制已发布交互页面的使用，无法阻止自行重建，也无法撤回旧页面、历史版本或缓存副本。
 
