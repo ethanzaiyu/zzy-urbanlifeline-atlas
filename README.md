@@ -1,7 +1,7 @@
 <a href="https://ethanzaiyu.github.io/zzy-bridge-oss-list/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/small.svg">
-    <img src="assets/cover.svg" width="100%" alt="Bridge Atlas · 桥梁科研工具图谱">
+    <img src="assets/cover.svg" width="100%" alt="UrbanLifeline Atlas · 城市生命线科研工具图谱">
   </picture>
 </a>
 

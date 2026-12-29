@@ -75,7 +75,7 @@ def renderMD():
  head=f'''<a href="{weburl}">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/small.svg">
-    <img src="assets/cover.svg" width="100%" alt="Bridge Atlas · 桥梁科研工具图谱">
+    <img src="assets/cover.svg" width="100%" alt="UrbanLifeline Atlas · 城市生命线科研工具图谱">
   </picture>
 </a>
 
@@ -198,7 +198,7 @@ def renderWeb(personal=False):
 <h3>如何试用</h3>
 <p>在独立环境使用不含敏感信息的已知小算例，记录系统、版本、硬件、输入、单位、日志和失败条件。对采集数据保留原始值，区分实测、受控试验、合成数据及仿真。工程结论须按适用规范独立复核。</p>
 <h3>本地收藏</h3><p>目录把收藏、显示偏好和最近打开的项目名保存在当前浏览器，最近记录可以在首页清除。搜索词不写入分享链接。浏览器可能限制本地文件的存储或剪贴板。可导出当前结果，或从收藏页导出个人清单。访问资源链接时会离开本页面。</p></article>'''
- nojs='<h1>桥梁科研工具图谱</h1><p>展开研究方向即可访问各项目。完整搜索、对照和收藏功能需要浏览器启用 JavaScript。</p>'+''.join('<details><summary>'+h(g['name'])+' · '+str(count[g['id']])+'</summary><ul>'+''.join('<li><a href="'+h(t['url'])+'">'+h(t['name'])+'</a> · '+h(t['use'])+'</li>' for t in items if t['group']==g['id'])+'</ul></details>' for g in groups)
+ nojs='<h1>城市生命线科研工具图谱</h1><p>展开研究方向即可访问各项目。完整搜索、对照和收藏功能需要浏览器启用 JavaScript。</p>'+''.join('<details><summary>'+h(g['name'])+' · '+str(count[g['id']])+'</summary><ul>'+''.join('<li><a href="'+h(t['url'])+'">'+h(t['name'])+'</a> · '+h(t['use'])+'</li>' for t in items if t['group']==g['id'])+'</ul></details>' for g in groups)
  nojs+=f'<p><a href="{url}/blob/main/BRIDGES.md">桥梁档案</a> · <a href="{url}/blob/main/ROUTES.md">实战路线</a></p>'
  top='个人研读版' if personal else 'OPEN RESEARCH'
  subs=dict(THEME=(R/'assets/theme.css').read_text(encoding='utf-8'),APP=(R/'assets/app.js').read_text(encoding='utf-8'),COVER=svg('cover'),SMALL=svg('small'),DATE=updated,TOP=top,YEAR=day[:4],GIT=url,PLAIN=nojs,POLICY=policy,DATA=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'),N=N,G=G,F=F,R=T,B=len(studies))
@@ -218,7 +218,7 @@ def renderWeb(personal=False):
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bridge Atlas · 窄屏预览</title>
+<title>UrbanLifeline Atlas · 窄屏预览</title>
 <style>
 body{margin:0;padding:12px;font:14px/1.5 system-ui;background:#e5eaf4;color:#13294e}main{display:flex;gap:18px;overflow:auto;padding:8px 1px}iframe{border:0;border-radius:14px;box-shadow:0 0 0 1px #c6d3eb;display:block;margin-top:5px}a{color:#204aae}section{flex:none}
 </style>
