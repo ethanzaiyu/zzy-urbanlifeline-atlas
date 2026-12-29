@@ -306,7 +306,7 @@ function render(){
   if(isRoute()&&state.route)openRoute(state.route)
  }
  updateSaved()
- document.title=home?'桥梁科研工具图谱 · Bridge Atlas':views[v]+' · Bridge Atlas'
+ document.title=home?'城市生命线科研工具图谱 · UrbanLifeline Atlas':views[v]+' · UrbanLifeline Atlas'
 }
 function toolDetails(n){
  const t=byName.get(n),b=studyByName.get(n),cmd='python -m pip install '+t.pip
@@ -425,7 +425,7 @@ function exportAs(k){
   saveBlob(encodeRows(rows[k]()),file[k]+'.csv')
  }else{
   const a=k==='page'?pageRows:current
-  saveBlob(csvText(a),'bridge-atlas-'+a.length+'.csv')
+  saveBlob(csvText(a),'urbanlifeline-atlas-'+a.length+'.csv')
  }
  dismiss()
 }

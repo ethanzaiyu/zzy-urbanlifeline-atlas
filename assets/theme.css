@@ -135,3 +135,8 @@ dialog.wide{width:min(780px,94vw)}dialog::backdrop{background:#0d204d5c;backdrop
 @media(max-width:354px){.controls button{width:34px}.head{gap:6px}.head .brand{font-size:17px}}
 @media print{.bar,#dock,.pager,.searchbar,.controls,button,.foot,.boxnote,.compareTabs,#toTop{display:none!important}body{background:white;color:black}.tool,.twin{break-inside:avoid}.grid{display:block}.tool{margin-bottom:5px}.description{display:block!important}.tool .name:after{content:"  " attr(href);font-size:9pt;word-break:break-all}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+/* Keep the longer wordmark clear of navigation and lock controls. */
+.head .brand{white-space:nowrap}
+@media(max-width:420px){.head{gap:5px}.head .brand{font-size:clamp(15px,4.45vw,18px);gap:4px;letter-spacing:-.6px}.head .logo{width:25px}.head .controls{gap:0}}
+@media(max-width:354px){.head .logo{display:none}.head .controls button{width:34px}}
+@media(min-width:761px) and (max-width:1050px){.head{gap:12px}.head .brand{font-size:17px}.head nav{gap:11px}.head #git{display:none}}
